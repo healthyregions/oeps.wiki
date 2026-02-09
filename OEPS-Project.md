@@ -205,15 +205,4 @@ Removing a variable from a data package does not remove it from the registry or 
 
 ---
 
-## Related Documentation
-
-- [OEPS docs index](https://healthyregions.github.io/oeps) – Technical documentation
-- [Adding data overview](guides/adding-data-overview.md)
-- [Merging data into OEPS](guides/merging-data-into-oeps.md)
-- [Provisioning OEPS Explorer](guides/provisioning-oeps-explorer.md)
-- [Registry data model](registry/data-model.md)
-- **UPDATE_2023_DATA_PACKAGE.md** (repo root) – Bk/Wk incident and 2023 package regeneration
-
----
-
 *Last updated: February 2025*
