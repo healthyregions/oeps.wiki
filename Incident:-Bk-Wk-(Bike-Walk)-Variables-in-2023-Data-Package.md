@@ -107,12 +107,4 @@ When checking for Bk/Wk in a package, search for column names containing `Bk` or
 
 ---
 
-## Related Documentation
-
-- **UPDATE_2023_DATA_PACKAGE.md** – Regenerating the 2023 data package
-- **QUESTION_FOR_MARYNIA_Map_Bk_Wk.md** – Map vs. registry decision for Bk/Wk
-- **metadata/Access_MOUDs.md** – Data sources and methodology for access measures
-
----
-
 *Last updated: February 2025*
