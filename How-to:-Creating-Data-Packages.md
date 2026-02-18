@@ -3,9 +3,6 @@ Data packages can be generated from data in OEPS based on the [Frictionless Data
 
 Package configurations live in `backend/oeps/data/package_rules/`. The current packages are **DSuite2018** and **DSuite2023**.
 
-!!! tip ""
-    [View in CLI reference &rarr;](../reference/cli/command-line-reference.md#create-data-package)
-
 ## Create a data package
 
 ### Basic usage
