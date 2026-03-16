@@ -1,5 +1,3 @@
-# data_to_merge
-
 This folder is the **handoff point** between the data-generating team and the engineer who maintains the OEPS backend. New CSV data that is ready to be incorporated into OEPS should be placed here.
 
 ---
