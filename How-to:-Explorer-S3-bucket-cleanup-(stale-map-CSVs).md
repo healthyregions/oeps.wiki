@@ -78,4 +78,3 @@ Recommended flow: run once with **Dry run** checked, review logs, then run again
 
 - CLI: `backend/oeps/commands/clean_explorer_bucket.py`
 - S3 helper: `backend/oeps/clients/s3.py` (`clear_s3_bucket`)
-- Generated CLI reference: [command-line-reference.md](../reference/cli/command-line-reference.md) (after `flask build-docs --cli-only`)
