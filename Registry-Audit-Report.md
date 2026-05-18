@@ -60,9 +60,6 @@ Rules depend on the semantic kind; see [Quality assurance rules](#quality-assura
 
 For percent variables whose names pair with a tract-count column (e.g. `BupTmDrP` with `BupCtTmDr`), rows were compared to `100 × count / TotTracts` when `TotTracts` exists on the same table. See [Roll-up consistency check](#roll-up-consistency-check).
 
-### Step 7 — Write this report
-
-Output includes every column name per table, registry metadata, audit status, and flags.
 
 ---
 
