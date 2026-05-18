@@ -1,7 +1,6 @@
 # Phase 1 — Complete registry-driven data audit
 
 **Generated:** 2026-05-18 18:44 UTC  
-**Generator:** `scripts/phase1_registry_audit_report_generator.py`  
 **Data directory:** `backend/oeps/data/tables/`  
 **Registry directory:** `backend/oeps/registry/variables/`  
 
