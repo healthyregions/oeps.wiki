@@ -164,90 +164,105 @@ Columns that **failed** automated QA (not a policy list from any GitHub issue).
 ```text
 Age15_44, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Liking an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `county-1990` (2 columns)
 
 ```text
 Age15_44, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Liking an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `county-2000` (3 columns)
 
 ```text
 Age15_44, DisbP, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Liking an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `county-2010` (1 columns)
 
 ```text
 Age15_44
 ```
+**Recommended:** Remove and re-calculate. Liking an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `county-2018` (6 columns)
 
 ```text
 Age15_44, EssnWrkE, OtherE, Ovr65, TotUnits, TotWrkE
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue. Inspect if TotUnits is okay (should be a large number).
 
 ### `county-2020` (1 columns)
 
 ```text
 RentalP
 ```
+**Recommended:** Remove and re-calculate. Need to resolve remaining measures as a separate issue.
 
 ### `county-2023` (2 columns)
 
 ```text
 Ovr65, RentalP
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue.
 
 ### `county-2025` (27 columns)
 
 ```text
 BupCtTmBk, BupCtTmDr, BupCtTmWk, BupTmBkP, BupTmDrP, BupTmWkP, MetCtTmBk, MetCtTmDr, MetCtTmWk, MetTmBkP, MetTmDrP, MetTmWkP, NaltCtTmBk, NaltCtTmDr, NaltCtTmWk, NaltTmBkP, NaltTmDrP, NaltTmWkP, OtpTmDrP, TlBupCtTmBk30, TlBupCtTmDr30, TlBupCtTmDr60, TlBupCtTmWk30, TlBupTmBk30P, TlBupTmDr30P, TlBupTmDr60P, TlBupTmWk30P
 ```
+**Recommended:** Remove and re-calculate. Currently set up as 2 separate issues: [#371](https://github.com/healthyregions/oeps/issues/371) & [#372](https://github.com/healthyregions/oeps/issues/372).
 
 ### `state-1980` (2 columns)
 
 ```text
 Age15_44, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `state-1990` (2 columns)
 
 ```text
 Age15_44, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `state-2000` (2 columns)
 
 ```text
 Age15_44, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `state-2010` (1 columns)
 
 ```text
 Age15_44
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods.
 
 ### `state-2018` (6 columns)
 
 ```text
 Age15_44, EssnWrkE, OtherE, Ovr65, TotUnits, TotWrkE
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue.
 
 ### `state-2022` (1 columns)
 
 ```text
 AvFlHcvD
 ```
+**Recommended:** Inspect
 
 ### `state-2023` (1 columns)
 
 ```text
 Ovr65
 ```
+**Recommended:** Inspect
 
 ### `tract-1980` (3 columns)
 
@@ -255,17 +270,22 @@ Ovr65
 Age15_44, ChildrenP, Ovr65
 ```
 
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue.
+
 ### `tract-1990` (5 columns)
 
 ```text
 Age15_44, ChildrenP, EduNoHsP, OtherP, Ovr65
 ```
 
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue.
+
 ### `tract-2000` (5 columns)
 
 ```text
 Age15_44, ChildrenP, DisbP, OtherP, Ovr65
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Need to resolve remaining measures as a separate issue.
 
 ### `tract-2010` (1 columns)
 
@@ -273,23 +293,28 @@ Age15_44, ChildrenP, DisbP, OtherP, Ovr65
 Age15_44
 ```
 
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. 
+
 ### `tract-2018` (4 columns)
 
 ```text
 Age15_44, Ndvi, Ovr65, SocCapInd
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Inspect NDVI and SocCapInd: may be okay if they have negative values.
 
 ### `tract-2020` (1 columns)
 
 ```text
 RentalP
 ```
+**Recommended:** Inspect.
 
 ### `tract-2023` (3 columns)
 
 ```text
 Ovr65, RentalP, SocCapInd
 ```
+**Recommended:** Remove and re-calculate. Likely an estimate not a percentage. Need to establish issue for Age15_44 and Ovr65 across multiple time periods. Inspect NDVI and SocCapInd: may be okay if they have negative values.
 
 ### `tract-sdoh-2014` (4 columns)
 
@@ -297,7 +322,7 @@ Ovr65, RentalP, SocCapInd
 LimMobInd, MicaInd, SocEcAdvIn, UrbCoreInd
 ```
 
-
+**Recommended:** This one is fine, no change. These measures have negative values..
 ---
 
 ## Complete column inventory by table source
