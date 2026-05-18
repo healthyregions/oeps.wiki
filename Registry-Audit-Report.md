@@ -321,8 +321,8 @@ Ovr65, RentalP, SocCapInd
 ```text
 LimMobInd, MicaInd, SocEcAdvIn, UrbCoreInd
 ```
-
 **Recommended:** This one is fine, no change. These measures have negative values..
+
 ---
 
 ## Complete column inventory by table source
