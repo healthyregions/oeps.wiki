@@ -6,7 +6,6 @@ OEPS **data (CSV)** and the **map (explorer)** do not always stay in sync. A PR 
 
 - [GitHub #390 — Map search: duplicate variable titles](https://github.com/healthyregions/oeps/issues/390) (duplicate search titles)
 - County rollup PR [#374](https://github.com/healthyregions/oeps/pull/374) (county-2025 MOUD/OTP rollups — separate from tract fixes)
-- Tract alignment: `tech-note/tract-2025-remediation.md`
 
 **Map:** https://oeps.healthyregions.org/map
 
