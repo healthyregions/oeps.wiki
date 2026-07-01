@@ -184,8 +184,6 @@ Expand **Read more about this data**:
 
 ---
 
----
-
 ## Root cause: Is GitHub / CI broken? Is `validate-registry` enough?
 
 ### Short answer
