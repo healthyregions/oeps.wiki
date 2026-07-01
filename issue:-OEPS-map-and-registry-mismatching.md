@@ -181,7 +181,6 @@ Expand **Read more about this data**:
 - `explorer/config/variables.json` — map variable → dataset/column mapping  
 - `explorer/config/sources.json` — datasets available per geography  
 - `backend/oeps/registry/variables/*.json` — per-variable `table_sources`  
-- `tech-note/github-issue-map-duplicate-variable-titles.md` — full duplicate-title list (GitHub issue draft)  
 
 ---
 
