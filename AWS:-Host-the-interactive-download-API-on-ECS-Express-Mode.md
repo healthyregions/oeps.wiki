@@ -143,5 +143,3 @@ https://oeps.healthyregions.org/download/interactive
 A working check is year `2023`, scale `County`, variable `MedInc`. The response is `oeps-county-2023-subset.zip` with 3144 CSV rows.
 
 A 500 that mentions `BQ_CREDENTIALS_FILE_PATH` or a path under `credentials\` means an old image is still running, or `.env` was copied into the image. Push a new image built with the `.dockerignore` above and update the service. Wait until only the new task is receiving traffic before testing again.
-
-All the works related to his is in https://github.com/healthyregions/oeps/issues/421
