@@ -2,25 +2,6 @@ OEPS public files used to live in the SDOH AWS account bucket `herop-geodata`. T
 
 This page is the ops record for the geodata cutover: what moved, which issues covered it, how prefixes work, and what to keep doing.
 
-## Related issues
-
-Parent epic: [#438 - Move OEPS AWS onto uiuc-ggis-oeps](https://github.com/healthyregions/oeps/issues/438) (closed).
-
-| Issue / PR | What it did |
-| --- | --- |
-| [#437](https://github.com/healthyregions/oeps/issues/437) | Host Flask interactive download on `uiuc-ggis-oeps` (ECS). Done before the bucket cutover; documented on the ECS wiki. |
-| [#439](https://github.com/healthyregions/oeps/issues/439) | Create `oeps-geodata` and copy `oeps/` + `census/` from `herop-geodata`. Old public URLs left unchanged. |
-| [#440](https://github.com/healthyregions/oeps/issues/440) / [#453](https://github.com/healthyregions/oeps/pull/453) | Point repo public URLs at `oeps-geodata.s3.us-east-2.amazonaws.com`. Also required an `explorer/` copy for map/CSV assets. |
-| [#454](https://github.com/healthyregions/oeps/issues/454) | Point GitHub Actions `AWS_*` secrets at OEPS account + `oeps-geodata` (IAM user `github-actions-oeps-geodata`). |
-| [#455](https://github.com/healthyregions/oeps/issues/455) | Production smoke: Data Access zips, explorer CSV/map, confirm old bucket still intact. |
-| [#458](https://github.com/healthyregions/oeps/issues/458) | Same-bucket alias: copy `census/bg-2018-*` to `oeps/bg-2018-*` for Metadata Manager / Geographic Boundaries. |
-| [#459](https://github.com/healthyregions/oeps/issues/459) | Document the standing `census/` vs `oeps/` dual-prefix rule in repo docs. |
-
-SDOH consumers (outside this repo's code):
-
-- OEPS indicators: [#441](https://github.com/healthyregions/oeps/issues/441), [#442](https://github.com/healthyregions/oeps/issues/442)
-- Metadata Manager: [SDOHPlace-MetadataManager#95](https://github.com/healthyregions/SDOHPlace-MetadataManager/issues/95), [#96](https://github.com/healthyregions/SDOHPlace-MetadataManager/issues/96)
-
 Do **not** delete `herop-geodata` as part of this work. It was left intact on purpose.
 
 ## What is running now
@@ -164,3 +145,22 @@ Old host should still resolve for leftover consumers until they switch; do not d
 - Delete or empty `herop-geodata` as part of routine OEPS ops
 - Put IAM secret values, BQ private keys, or access keys in this wiki
 - Treat #437 / ECS hosting as the same workstream as this bucket migration (related epic, separate wiki)
+
+## Related issues
+
+Parent epic: [#438 - Move OEPS AWS onto uiuc-ggis-oeps](https://github.com/healthyregions/oeps/issues/438) (closed).
+
+| Issue / PR | What it did |
+| --- | --- |
+| [#437](https://github.com/healthyregions/oeps/issues/437) | Host Flask interactive download on `uiuc-ggis-oeps` (ECS). Done before the bucket cutover; documented on the ECS wiki. |
+| [#439](https://github.com/healthyregions/oeps/issues/439) | Create `oeps-geodata` and copy `oeps/` + `census/` from `herop-geodata`. Old public URLs left unchanged. |
+| [#440](https://github.com/healthyregions/oeps/issues/440) / [#453](https://github.com/healthyregions/oeps/pull/453) | Point repo public URLs at `oeps-geodata.s3.us-east-2.amazonaws.com`. Also required an `explorer/` copy for map/CSV assets. |
+| [#454](https://github.com/healthyregions/oeps/issues/454) | Point GitHub Actions `AWS_*` secrets at OEPS account + `oeps-geodata` (IAM user `github-actions-oeps-geodata`). |
+| [#455](https://github.com/healthyregions/oeps/issues/455) | Production smoke: Data Access zips, explorer CSV/map, confirm old bucket still intact. |
+| [#458](https://github.com/healthyregions/oeps/issues/458) | Same-bucket alias: copy `census/bg-2018-*` to `oeps/bg-2018-*` for Metadata Manager / Geographic Boundaries. |
+| [#459](https://github.com/healthyregions/oeps/issues/459) | Document the standing `census/` vs `oeps/` dual-prefix rule in repo docs. |
+
+SDOH consumers (outside this repo's code):
+
+- OEPS indicators: [#441](https://github.com/healthyregions/oeps/issues/441), [#442](https://github.com/healthyregions/oeps/issues/442)
+- Metadata Manager: [SDOHPlace-MetadataManager#95](https://github.com/healthyregions/SDOHPlace-MetadataManager/issues/95), [#96](https://github.com/healthyregions/SDOHPlace-MetadataManager/issues/96)
